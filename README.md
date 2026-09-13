@@ -350,7 +350,7 @@ This project is licensed under the MIT License — see the [LICENSE](LICENSE) fi
 
 <div align="center">
 
-Built with ❤️ by **Pranshu** · VIT Pune · GESOC 2026
+Built with ❤️ by **Aniket** · VIT Pune · GESOC 2026
 
 [![GitHub](https://img.shields.io/badge/GitHub-DevAni27-181717?style=flat&logo=github)](https://github.com/DevAni27)
 
