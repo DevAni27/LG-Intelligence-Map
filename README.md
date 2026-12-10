@@ -31,6 +31,20 @@ Built and submitted as a GESOC 2026 project under the Liquid Galaxy organization
 
 ---
 
+## 🎬 Project Demo
+
+Watch Global Pulse in action — real-time global event monitoring, AI-powered intelligence, and immersive multi-screen Liquid Galaxy visualization.
+
+
+
+https://github.com/user-attachments/assets/57db1387-3f63-43cc-a2cd-bbef39f60b4e
+
+
+
+
+
+---
+
 ## Features
 
 ### 🌍 Real-Time Event Monitoring
